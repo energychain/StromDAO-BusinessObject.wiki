@@ -1,6 +1,6 @@
 ## Hintergrund
 
-Für den Konsens der Energiebranche muss sichergestellt sein, dass Einigkeit (Konsens) über die eingespeiste und entnommenen Strommengen besteht. Geeichte Zählwerke geben garantieren den Marktteilnehmern, dass keine Strommenge doppelt berechnet wird, die Leitungsverluste kompensiert und keine Entnahme ohne Messung möglich ist. 
+Für den Konsens der Energiebranche muss sichergestellt sein, dass Einigkeit (Konsens) über die eingespeiste und entnommenen Strommengen besteht. Geeichte Zählwerke garantieren den Marktteilnehmern, dass keine Strommenge doppelt berechnet wird, die Leitungsverluste kompensiert und keine Entnahme ohne Messung möglich ist. 
 
 ## Konsens
 
