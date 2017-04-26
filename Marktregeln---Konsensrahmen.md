@@ -22,6 +22,7 @@ Es kommen sogenannte SmartContracts zum Einsatz. Jeder SmartContract hat zwei Ak
 
 ```javascript
 contract Stromlieferung {
+    ...
     address lieferant;
     address abnehmer;
 
@@ -29,6 +30,7 @@ contract Stromlieferung {
     datetime dauer;
     
     uint liefermenge;
+    ...
 }
 ```
 
