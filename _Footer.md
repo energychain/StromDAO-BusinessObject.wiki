@@ -1,1 +1,1 @@
-_Building the digital energy infrastructure of the future._ -[Strom**DAO**](https://stromdao.de/)  
+_Digital Energy Infrastructure for Tomorrow._ -[Strom**DAO**](https://stromdao.de/)  
