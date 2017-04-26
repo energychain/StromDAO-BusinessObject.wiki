@@ -21,15 +21,15 @@ Die Blockchain Technologie dient zur Sicherstellung der Konsensregeln. Durch die
 Es kommen sogenannte SmartContracts zum Einsatz. Jeder SmartContract hat zwei Akteure, entsprechend der Beziehung für Lieferung und Abnahme, sowie eine Zeitdauer in der Vergangenheit und eine Liefermenge. 
 
 ```javascript
-contract Stromlieferung {
+contract PowerDelivery {
     ...
-    address lieferant;
-    address abnehmer;
+    address from;
+    address to;
 
-    datetime startzeitpunkt;
-    datetime dauer;
+    datetime start;
+    datetime duration;
     
-    uint liefermenge;
+    uint quantity;
     ...
 }
 ```
@@ -48,18 +48,18 @@ Im Kontext der Blockchain bildet ein gültiger SmartContract für eine Stromlief
 ```javascript
 // Erweitert um Eigentümer und Preis
 
-contract Stromlieferung {
+contract PowerDelivery {
     ...
-    address eigentümer;
-    uint preis;
+    address owner;
+    address from;
+    address to;
 
-    address lieferant;
-    address abnehmer;
-
-    datetime startzeitpunkt;
-    datetime dauer;
+    datetime start;
+    datetime duration;
     
-    uint liefermenge;
+    uint quantity;
+    
+    uint price;
     ...
 }
 ```
