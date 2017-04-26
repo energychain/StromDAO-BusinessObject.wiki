@@ -41,4 +41,25 @@ Für einen Konsens muss sichergestellt sein:
 * Die Akteure müssen sich darauf verlassen können, dass es alle Zählerstandsveränderungen durch SmartContracts zur Stromlieferung abgedeckt sind.
 * Die Akteure müssen sich darauf verlassen können, dass nur geeichte Stromzähler (=Gültigkeit) zum Einsatz kommen.
 
+## Digital Assets des Strommarktes
 
+Im Kontext der Blockchain bildet ein gültiger SmartContract für eine Stromlieferung ein digitales Gut, welches einen Besitzer hat, der sich ändern kann. Das digitale Gut hat einen Lebenszyklus, welcher sich von der Vertragserstellung bis zur Vertragserfüllung erstreckt. Der Vertrag ist erst erfüllt, sobald die Lieferbedingungen eingehalten wurden (Konsens) und der vereinbarte Wert/Preis bezahlt wurde. 
+
+```javascript
+// Erweitert um Eigentümer und preis
+
+contract Stromlieferung {
+    ...
+    address eigentümer;
+    uint preis;
+
+    address lieferant;
+    address abnehmer;
+
+    datetime startzeitpunkt;
+    datetime dauer;
+    
+    uint liefermenge;
+    ...
+}
+```
