@@ -10,11 +10,11 @@ Zählwerke messen nur an den jeweiligen Netzanschlusspunkten. Zur Vereinfachung 
 
 Die Netzstabilität schreibt vor, dass die Bilanz aus Einspeisung=Entnahme(+Netzverluste) zu jedem Zeitpunkt ausgeglichen sein muss, um die Netzfrequenz von 50 Herz stabil zu halten. Zur Herstellung der Bedingung Einspeisung=Entnahme ist somit eine Fristenkongruenz notwendig (Mittelherkunft => Mittelverwendung).
 
-## Definition: Konsens bei nachträglicher Fakturierung
+### Definition: Konsens bei nachträglicher Fakturierung
 
 Ist in einer Zeitdauer das Stromnetz betrieben worden (=50 Hz gehalten) und es hat eine Einspeisung und eine Entnahme stattgefunden, so kann nach dem Lieferzeitpunkt aus den Zählerständen eine gültige Abrechnung erstellt werden. Eine eingespeiste Strommenge (Watt-Stunden beim Einspeisezähler) kann eindeutig einer entnommenen Strommenge (Watt-Stunden beim Entnahmezähler) zugeordnet werden.
 
-## Definition: Rolle der Blockchain im Strommarkt
+### Definition: Rolle der Blockchain im Strommarkt
 
 Die Blockchain Technologie dient zur Sicherstellung der Konsensregeln. Durch die physikalischen Eigenschaften von Strom (kann im Netz nicht gespeichert werden, es entstehen Verluste beim Transport,...) müssen einige Eigenschafen der konventionellen Blockchain-Technologie modifiziert werden, damit sie im Strommarkt angewendet werden können.
 
