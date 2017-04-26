@@ -63,3 +63,7 @@ contract PowerDelivery {
     ...
 }
 ```
+
+Da Preis und Strommenge maßgeblich von den anderen Parametern (Dauer, Zeitpunkt) abhängig sind, muss das digitale Gut "PowerDelivery" (Stromlieferung) immer als Einheit aus allen Parametern betrachtet werden.
+
+Bei der Implementierung im StromDAO-BusinessObject handelt es sich bei einem PowerDelivery SmartContract daher um einen elementaren (atomaren) Vertrag.
