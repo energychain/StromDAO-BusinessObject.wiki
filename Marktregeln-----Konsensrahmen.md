@@ -34,7 +34,7 @@ contract Stromlieferung {
 }
 ```
 
-Für den Konsens muss sichergestellt sein:
+Für einen Konsens muss sichergestellt sein:
 * Für jede Stromlieferung existiert ein gültiger SmartContract
 * Hat ein SmartContract einen Lieferant/Abnehmer, so kann dieser zwar geändert, aber nicht gelöscht werden (=> Vertrag ist nur gültig, wenn Lieferant und Abnehmer gesetzt sind).
 * Startzeitpunkt, Dauer und Liefermengen können geändert werden, allerdings nicht nicht nach dem Zeitpunkt des Startes plus Dauer. 
