@@ -226,7 +226,7 @@ Dies führt dazu, dass Sie Zählerstände mit einer anderen Adresse signieren un
 Probieren Sie die Objekte und Methoden gerne noch einmal mit Introspect aus, um mit einer der wichtigsten Eigenschaften der Blockchain vertraut zu werden: Dezentraler Konsens. 
 
 ## End-To-End Test
-End-To-End Test (Snappin): [JS Fiddle öffnen](https://jsfiddle.net/zoernert/rr90uqdq/?utm_source=website&utm_medium=embed&utm_campaign=rr90uqdq)
+End-To-End Test (Snappin): [JS Fiddle öffnen](https://jsfiddle.net/zoernert/rr90uqdq/6/?utm_source=website&utm_medium=embed&utm_campaign=rr90uqdq)
 
 Auf dieser Seite können Sie nun Zählerstände eingeben. Dann ein Settlement/Clearing durchführen und letztendlich einzelne Transaktionen zwischen zwei Adressen verbuchen.
 
