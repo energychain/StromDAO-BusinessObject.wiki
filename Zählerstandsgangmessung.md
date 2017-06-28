@@ -1,4 +1,4 @@
-# Zählerstandsgangmessung (ZSG)- Teil 1
+# Einführung Teil 1
 
 Erhalten Sie eine praktische Einführung in die Verwendung der Blockchain Technologie für die Energiewirtschaft. Es werden die Smart Contracts, sowie die Business Logik vorgestellt. 
 
@@ -52,7 +52,10 @@ Probieren Sie nun mit einmal einen Lookup mit folgenden Adressen aus:
 - Können Sie selbst Messwerte als 0xAb93aA1C714FeB6D3B16DeF77cB9D25b291E5c9C schreiben? (Probieren Sie es aus...)
 - Wie sieht der Algorithmus aus, um aus Zählerstandsdaten einen abrechenbaren Wert zu machen?
 
-# Zählerstandsgangmessung (ZSG)- Teil 2
+
+***
+
+# Einführung Teil 2
 
 Im Teil 1 dieser Einführung wurden die Grundlagen geschaffen, mit denen Zählerstände sicher und unveränderbar in die **STROM**DAO Blockchain geschrieben werden. Verwendet wurde das Business Object, welches eine Abstraktion zwischen dem Protokoll der Blockchain Technologie als Konsensinstrument und den Prozessen (Ablesung, Protokollierung,...) als Werkzeug zur Veränderung des Konsens. 
 
@@ -166,9 +169,9 @@ D.h. gelöst wird die Herausforderung, dass eine Blockchain keine negativen Wert
 - Benötigt man historische Messdaten? 
 - Können Verbräuche geschätzt werden? (Welche Konsequenz hat dies?)
 
+***
 
-
-# Zählerstandsgangmessung (ZSG)- Teil 3
+# Einführung Teil 3
 
 Im Teil 2 dieser Einführung wurden SmartContracts als Regelwerke vorgestellt, welche den Konsens in der  **STROM**DAO Energy Blockchain verändern. 
 
