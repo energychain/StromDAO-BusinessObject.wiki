@@ -184,7 +184,7 @@ Damit wir die Buchungen für die Stromkunden vornehmen können, wird ein Stromko
 Stromkonto anlegen (Snappin): [JS Fiddle öffnen](https://jsfiddle.net/zoernert/dhrf18um/5/?utm_source=website&utm_medium=embed&utm_campaign=dhrf18um)
 
 **Hinweis:**
-Für diese vereinfachte Einführung wird ein fester Stromkontovertrag verwendet, der einige zusätzliche Merkmale für Entwickler besitzt und damit _keine Berechtigungen_ benötigt! (Der Aufbau von Berechtigungsstrukturen ist nicht Bestandteil dieser Einführung).   
+Für diese vereinfachte Einführung wird ein fester Stromkontovertrag mit der Addresse `0x19BF166624F485f191d82900a5B7bc22Be569895` verwendet. Dieser spezielle Stromkontovertrag besitzt einige zusätzliche Merkmale für Entwickler und benötigt _keine Berechtigungen_! (Der Aufbau von Berechtigungsstrukturen ist nicht Bestandteil dieser Einführung).
 
 
 ## Settlement/Clearing anlegen
