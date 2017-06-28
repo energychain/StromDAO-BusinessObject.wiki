@@ -26,7 +26,7 @@ Diese Transaktion kann ausgeführt werden von:
 
 Im folgenden wird das Business Object verwendet, um zunächst Zählerstände in die Blockchain zu schreiben. Dies soll Sie vertraut im Umgang mit den Werkzeugen machen.
 
-Zählerdaten Demo (Snappin): [JS Fiddle öffnen](https://jsfiddle.net/zoernert/86kug7uy/24/?utm_source=website&utm_medium=embed&utm_campaign=86kug7uy)
+Zählerdaten Demo (Snappin): [JS Fiddle öffnen](https://jsfiddle.net/zoernert/86kug7uy/31/?utm_source=website&utm_medium=embed&utm_campaign=86kug7uy)
 
 ### Was im Hintergrund geschieht
 
@@ -181,7 +181,7 @@ Damit wir die Buchungen für die Stromkunden vornehmen können, wird ein Stromko
 Stromkonto anlegen (Snappin): [JS Fiddle öffnen](https://jsfiddle.net/zoernert/dhrf18um/5/?utm_source=website&utm_medium=embed&utm_campaign=dhrf18um)
 
 **Hinweis:**
-Für diese vereinfachte Einführung wird ein fester Stromkontovertrag verwendet, der einige zusätzliche Merkmale für Entwickler besitzt und damit _keine Berechtigungen_ benötigt! (Der Aufgbau von Berechtigungsstrukturen ist nicht Bestandteil dieser Einführung).   
+Für diese vereinfachte Einführung wird ein fester Stromkontovertrag verwendet, der einige zusätzliche Merkmale für Entwickler besitzt und damit _keine Berechtigungen_ benötigt! (Der Aufbau von Berechtigungsstrukturen ist nicht Bestandteil dieser Einführung).   
 
 
 ## Settlement/Clearing anlegen
