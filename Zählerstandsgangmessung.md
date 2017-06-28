@@ -192,7 +192,7 @@ Für diese vereinfachte Einführung wird ein fester Stromkontovertrag mit der Ad
 In dieser Einführung verwenden wir eine vereinfachte Abrechnung, bei der eine direkte Umrechnung von Strommenge in Abrechnungsbetrag angenommen wird. 
 
 
-Clearing anlegen (Snappin): [JS Fiddle öffnen](https://jsfiddle.net/zoernert/ertb89va/5/?utm_source=website&utm_medium=embed&utm_campaign=ertb89va)
+Clearing anlegen (Snappin): [JS Fiddle öffnen](https://jsfiddle.net/smuemd/ma4kwx8e/)
 
 Merken Sie sich nach dem Anlegen Ihres Clearing auch diese Adresse. Selbstverständlich können Sie alternativ zu Ihrer eigenen Adresse (s.h. Teil 1), auch eine andere (gültige) Adresse als `MeterPoint` angeben.
 
